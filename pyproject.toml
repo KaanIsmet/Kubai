@@ -1,0 +1,11 @@
+[project]
+name = "Kubai"
+version = "0.1.0"
+description = "Kubai is a Ollama client for Python. It provides a simple interface to interact with Ollama's API, allowing you to manage your Ollama models and perform various operations such as creating, updating, and deleting models."
+authors = [
+    { name = "Kaan Okul"}
+]
+dependencies = [
+    "ollama",
+    "chromadb"
+]
